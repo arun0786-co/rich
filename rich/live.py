@@ -383,7 +383,7 @@ if __name__ == "__main__":  # pragma: no cover
                     (random.random() * 320) + 1
                 )
                 if len(exchange_rate_dict) > len(exchanges) - 1:
-                    exchange_rate_dict.pop(list(exchange_rate_dict.keys())[0])
+                    exchange_rate_dict.pop(next(iter(exchange_rate_dict.keys())))
                 table = Table(title="Exchange Rates")
 
                 table.add_column("Source Currency")
