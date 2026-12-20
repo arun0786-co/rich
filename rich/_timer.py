@@ -18,4 +18,4 @@ def timer(subject: str = "time") -> Generator[None, None, None]:
     finally:
         elapsed = time() - start
         elapsed_ms = elapsed * 1000
-        print(f"{subject} elapsed {elapsed_ms:.2f}ms")
+        print(f"{subject} elapsed {elapsed_ms:.1f}ms")
