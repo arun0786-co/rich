@@ -64,8 +64,8 @@ def ratio_resolve(total: int, edges: Sequence[Edge]) -> list[int]:
             # Since edge sizes can only be integers we need to add the remainder
             # to the following line
             remainder = _Fraction(0)
-            for i, edge in flexible_edges:
-                size, remainder = divmod(portion * edge.ratio + remainder, 1)
+            for i, edge_inner in flexible_edges:
+                size, remainder = divmod(portion * edge_inner.ratio + remainder, 1)
                 sizes[i] = size
             break
     # Sizes now contains integers only
