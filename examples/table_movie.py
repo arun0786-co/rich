@@ -62,8 +62,10 @@ BEAT_TIME = 0.04
 
 @contextmanager
 def beat(length: int = 1) -> None:
-    yield
-    time.sleep(length * BEAT_TIME)
+    try:
+        yield
+    finally:
+        time.sleep(length * BEAT_TIME)
 
 
 table = Table(show_footer=False)
