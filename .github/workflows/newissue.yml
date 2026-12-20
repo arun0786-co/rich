@@ -19,7 +19,7 @@ jobs:
         run: faqtory suggest "$TITLE" > suggest.md   
       - name: Read suggest.md
         id: suggest
-        uses: juliangruber/read-file-action@v1
+        uses: juliangruber/read-file-action@271ff311a4947af354c6abcd696a306553b9ec18 # v1
         with:
           path: ./suggest.md
       - name: Suggest FAQ
