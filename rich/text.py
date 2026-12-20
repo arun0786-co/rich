@@ -1228,8 +1228,8 @@ class Text(JupyterMixin):
                 new_lines.justify(
                     console, width, justify=wrap_justify, overflow=wrap_overflow
                 )
-            for line in new_lines:
-                line.truncate(width, overflow=wrap_overflow)
+            for ln in new_lines:
+                ln.truncate(width, overflow=wrap_overflow)
             lines.extend(new_lines)
         return lines
 
